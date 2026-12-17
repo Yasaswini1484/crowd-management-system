@@ -21,7 +21,7 @@ The UI listens for `live_occupancy` and `alert` events. It does not start or sto
 
 ## Authentication
 
-The login token is stored in `sessionStorage` for the current browser tab. Routes nested under `ProtectedRoute` require a token. The backend must also validate the token for protected API requests.
+Routes nested under `ProtectedRoute` require a token. The backend must also validate the token for protected API requests.
 
 ## Dashboard data
 
