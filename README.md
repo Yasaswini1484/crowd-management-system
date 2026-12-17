@@ -11,10 +11,10 @@ npm start
 
 ## Environment
 
-The frontend reads `REACT_APP_SOCKET_URL` from the `.env` file for the Socket.IO host. The current value points to the same host used by the REST API:
+The frontend reads `APP_SOCKET_URL` from the `.env` file for the Socket.IO host. The current value points to the same host used by the REST API:
 
 ```env
-REACT_APP_SOCKET_URL=https://hiring-dev.internal.kloudspot.com
+APP_SOCKET_URL=https://hiring-dev.internal.kloudspot.com
 ```
 
 The UI listens for `live_occupancy` and `alert` events. It does not start or stop the backend simulation.
