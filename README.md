@@ -17,7 +17,7 @@ The frontend reads `REACT_APP_SOCKET_URL` from the `.env` file for the Socket.IO
 REACT_APP_SOCKET_URL=https://hiring-dev.internal.kloudspot.com
 ```
 
-Confirm the actual Socket.IO host, path, namespace and authentication handshake with the backend team. The UI listens for `live_occupancy` and `alert` events. It does not start or stop the backend simulation.
+The UI listens for `live_occupancy` and `alert` events. It does not start or stop the backend simulation.
 
 ## Authentication
 
