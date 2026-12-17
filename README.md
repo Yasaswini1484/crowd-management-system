@@ -17,11 +17,11 @@ The frontend reads `REACT_APP_SOCKET_URL` from the `.env` file for the Socket.IO
 REACT_APP_SOCKET_URL=https://hiring-dev.internal.kloudspot.com
 ```
 
-Confirm the actual Socket.IO host, path, namespace and authentication handshake with the backend team. The UI listens for `live_occupancy` and `alert` events. It does not start or stop the backend simulation.
+The UI listens for `live_occupancy` and `alert` events. It does not start or stop the backend simulation.
 
 ## Authentication
 
-The login token is stored in `sessionStorage` for the current browser tab. Routes nested under `ProtectedRoute` require a token. The backend must also validate the token for protected API requests.
+Routes nested under `ProtectedRoute` require a token. The backend must also validate the token for protected API requests.
 
 ## Dashboard data
 
