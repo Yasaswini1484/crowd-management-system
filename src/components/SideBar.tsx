@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useDispatch } from "react-redux";
 import { useNavigate } from "react-router";
-import { LayoutDashboard, UsersRound, PanelLeftClose, PanelLeftOpen, LogOut } from "lucide-react";
+import { LayoutDashboard, UsersRound, LogOut } from "lucide-react";
 import { toggleSection } from "../utils/selectedSection";
 import { clearToken } from "../utils/appToken";
 import { Menu } from "lucide-react";

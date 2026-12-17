@@ -2,7 +2,7 @@ const API_BASE_URL = "https://hiring-dev.internal.kloudspot.com";
 
 interface LoginParams { email: string | null; password: string | null }
 
-async function request<T = any>(path: string, token?: string, options: RequestInit = {}) {
+async function request(path: string, token?: string, options: RequestInit = {}) {
   const response = await fetch(`${API_BASE_URL}${path}`, {
     ...options,
     headers: {

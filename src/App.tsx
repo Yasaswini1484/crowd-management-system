@@ -1,8 +1,8 @@
 import React from 'react';
-import logo from './logo.svg';
+
 import './App.css';
 import { Outlet } from "react-router";
-import { Provider,useSelector} from "react-redux";
+import { Provider} from "react-redux";
 import store from "./utils/store";
 
 const App = ()=> {
