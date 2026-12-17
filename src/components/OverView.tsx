@@ -7,7 +7,7 @@ import { Activity, RefreshCw, TrendingUp, TrendingDown, Minus } from "lucide-rea
 import { API_BASE_URL, footFall, dwellTime, overallOccupancy, demographics } from "../utils/request";
 import { storeSelectedDate } from "../utils/selectedDate";
 
-const SOCKET_URL = process.env.REACT_APP_SOCKET_URL || API_BASE_URL;
+const SOCKET_URL = process.env.APP_SOCKET_URL || API_BASE_URL;
 
 const readNumber = (value: any, keys: string[], fallback = 0): number => {
   for (const key of keys) {
